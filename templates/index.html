@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8" />
+    <title>WEB-сервис</title>
+    <link rel="stylesheet" href="/static/styleH.css" />
+</head>
+<body>
+    <div class="container">
+        <h1>WEB-сервис</h1>
+
+        <div class="input-group">
+            <label for="inputField">Строка для поиска:</label>
+            <input type="text" id="inputField" placeholder="Введите текст здесь" />
+        </div>
+
+        <!--Для поиска:-->
+        <!--<script async src="https://cse.google.com/cse.js?cx=871f60bc2508a49cb">
+        </script>
+        <div class="gcse-search"></div>-->
+
+        <div class="buttons">
+            <button id="btn1" onclick="buttonClicked(1)">Парсинг сайта</button>
+            <button id="btn2" onclick="buttonClicked(2)">Web-поиск</button>
+            <button id="btn3" onclick="buttonClicked(3)">Кнопка 3</button>
+        </div>
+
+        <div id="output" style="font-family: Arial, sans-serif; line-height: 1.5; margin-top: 20px;">Здесь будет вывод результатов...</div>
+
+    </div>
+    <script src="/static/script.js"></script>
+    <!--<script>
+        function buttonClicked(num) {
+            const btn = document.getElementById(`btn${num}`);
+            btn.textContent = `Нажата кнопка ${num}`;
+            const output = document.getElementById('output');
+            const inputText = document.getElementById('inputField').value;
+            output.textContent = `Вы нажали кнопку ${num}. Текст в поле: "${inputText}"`;
+        }
+    </script>-->
+</body>
+</html>

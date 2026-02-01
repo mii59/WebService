@@ -1,0 +1,120 @@
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: #f0f4f8;
+    color: #333;
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    height: 100vh;
+    margin: 0;
+    padding: 20px;
+}
+
+.container {
+    background: white;
+    padding: 30px 40px;
+    border-radius: 10px;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+    width: 100%;
+    max-width: 2000px; /*максимальна€ ширина дл€ больших экранов*/
+    margin: 0 auto;    /*центрируем блок*/
+    box-sizing: border-box;
+    text-align: center;
+}
+
+.input-group input[type="text"] {
+    flex-grow: 3; /* занимает в 3 раза больше места, чем label */
+    min-width: 0; /* чтобы flex корректно сжимал поле */
+    padding: 10px 15px;
+    border: 2px solid #007BFF;
+    border-radius: 6px;
+    font-size: 16px;
+    box-sizing: border-box;
+    transition: border-color 0.3s ease;
+    max-width: 100%; /* не выходит за пределы контейнера */
+}
+
+/* „тобы контейнер мог сжиматьс€ на маленьких экранах */
+.input-group {
+    display: flex;
+    align-items: center;
+    margin-bottom: 20px;
+    flex-wrap: wrap; /* разрешаем перенос на новую строку */
+}
+
+    .input-group label {
+        margin-right: 10px;
+        font-weight: 600;
+        white-space: nowrap;
+        flex-grow: 1; /* занимает меньше места */
+        flex-shrink: 0; /* не сжимаетс€ меньше своего размера */
+        margin-bottom: 5px; /* отступ при переносе */
+    }
+
+/* Ќа очень маленьких экранах сделаем метку и поле по вертикали */
+@media (max-width: 480px) {
+    .input-group {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+        .input-group label {
+            margin-bottom: 8px;
+        }
+
+        .input-group input[type="text"] {
+            flex-grow: 1;
+            width: 100%;
+        }
+}
+
+.buttons button {
+    background: linear-gradient(145deg, #5a4b8a, #6a5aa9); /* сдвиг в сторону синего */
+    border: none;
+    color: white;
+    padding: 12px 30px;
+    margin: 5px;
+    border-radius: 6px;
+    font-size: 16px;
+    cursor: pointer;
+    transition: background 0.3s ease, transform 0.1s ease, box-shadow 0.2s ease;
+    box-shadow: 0 6px 12px rgba(106, 90, 169, 0.6);
+    user-select: none;
+    min-width: 180px;
+    display: inline-block;
+    text-align: center;
+}
+
+    .buttons button:hover {
+        background: linear-gradient(145deg, #473f6b, #5a4b8a);
+        box-shadow: 0 8px 16px rgba(74, 58, 107, 0.8);
+    }
+
+    .buttons button:active {
+        transform: translateY(2px);
+        box-shadow: inset 0 2px 5px rgba(0,0,0,0.3);
+        background: linear-gradient(145deg, #362f4e, #473f6b);
+    }
+
+
+#output {
+    margin-top: 25px;
+/*    font-weight: 600;
+    color: #007BFF;
+*/    min-height: 24px;
+    text-align: left;
+}
+
+    #output h3 {
+        color: #2c3e50;
+        margin-bottom: 8px;
+    }
+
+    #output ul {
+        padding-left: 20px;
+        margin-bottom: 15px;
+    }
+
+    #output li {
+        margin-bottom: 4px;
+    }
